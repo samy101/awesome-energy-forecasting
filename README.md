@@ -98,6 +98,7 @@ If you want to contribute to this list, open an issue, or submit a pull request.
    * [Multi-step Time Series Forecasting with Machine Learning for Electricity Usage](https://machinelearningmastery.com/multi-step-time-series-forecasting-with-machine-learning-models-for-household-electricity-consumption/)
    * [Short Term Load Forecasting](https://link.springer.com/chapter/10.1007/978-3-030-28669-9_2)
    * [Energy forecasting tools and services - ](https://onlinelibrary.wiley.com/doi/pdf/10.1002/widm.1235)
+   * [Machine Learning for Renewable-Powered Data Centers and AI Workloads: Sustainability Evidence from Simulation to Field (Sustainability, 2026)](https://www.mdpi.com/2071-1050/18/23/12320)
 
    - **Deep learning for forecasting**
       * [Paper list of Time-series Forecasting with Deep Learning](https://github.com/danielgy/Paper-List-of-Time-Series-Forecasting-with-Deep-Learning)
